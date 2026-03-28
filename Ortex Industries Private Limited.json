@@ -1,0 +1,385 @@
+{
+  "name": "Ortex Industries Private Limited",
+  "nodes": [
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM",
+          "mode": "list",
+          "cachedResultName": "Ortex_Industries_Chatbot_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1660073207,
+          "mode": "list",
+          "cachedResultName": "About Company",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit#gid=1660073207"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        912,
+        96
+      ],
+      "id": "bdd9b38e-80db-4b07-835f-fe11bc940b80",
+      "name": "About Company",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "0hr9uUCI679DmwLp",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM",
+          "mode": "list",
+          "cachedResultName": "Ortex_Industries_Chatbot_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1600076634,
+          "mode": "list",
+          "cachedResultName": "Customization & Bulk Orders",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit#gid=1600076634"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        624,
+        144
+      ],
+      "id": "b74e4501-6d1a-4694-afe8-f309ef24b0f0",
+      "name": "Customization & Bulk Orders",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "0hr9uUCI679DmwLp",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM",
+          "mode": "list",
+          "cachedResultName": "Ortex_Industries_Chatbot_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1657849467,
+          "mode": "list",
+          "cachedResultName": "Chatbot Q&A",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit#gid=1657849467"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        752,
+        112
+      ],
+      "id": "30b9c83b-ee77-4f17-a9f4-bf732c99fab6",
+      "name": "Chatbot Q&A",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "0hr9uUCI679DmwLp",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM",
+          "mode": "list",
+          "cachedResultName": "Ortex_Industries_Chatbot_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1794561702,
+          "mode": "list",
+          "cachedResultName": "Product Categories",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit#gid=1794561702"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        288,
+        144
+      ],
+      "id": "186298e1-ae16-4afb-9e03-10f2e3c5864d",
+      "name": "Product Categories",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "0hr9uUCI679DmwLp",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM",
+          "mode": "list",
+          "cachedResultName": "Ortex_Industries_Chatbot_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1758211933,
+          "mode": "list",
+          "cachedResultName": "customer details collect",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/10iInSqj3JxUV7ZAaWmtBxghPyDbXTCRC5xJr_gOYDgM/edit#gid=1758211933"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Name": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Name', ``, 'string') }}",
+            "Mobile number": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Mobile_number', ``, 'string') }}",
+            "Email address": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Email_address', ``, 'string') }}",
+            "Quantrequiredity ": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Quantrequiredity_', ``, 'string') }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Mobile number",
+              "displayName": "Mobile number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email address",
+              "displayName": "Email address",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Quantrequiredity ",
+              "displayName": "Quantrequiredity ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        496,
+        112
+      ],
+      "id": "4fa9dd2c-3204-4378-8072-5b9d8812ec28",
+      "name": "customer details collect",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "0hr9uUCI679DmwLp",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -16,
+        128
+      ],
+      "id": "0bd905ff-62de-4279-878f-504b6c7562d4",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "OARX2WuLsK4X3p6f",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        368,
+        -240
+      ],
+      "id": "dceded27-43e0-4293-bdb3-6752928987a3",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "contextWindowLength": 25
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        144,
+        144
+      ],
+      "id": "5860717d-0df2-469d-b39e-1dac15d0226c",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "public": true,
+        "initialMessages": "Hi there! 👋\nMy name is Bittu Kumar. How can I assist you today?",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        -144,
+        -240
+      ],
+      "id": "11bece9b-f054-4b19-a8da-2291cb5d4109",
+      "name": "When chat message received",
+      "webhookId": "00f028aa-ce44-440c-a861-5a192723d341"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "About Company": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Customization & Bulk Orders": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chatbot Q&A": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Product Categories": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "customer details collect": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "36747cbd-304a-40e1-994f-28bbdd690369",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "f7ae03a733fbf2147cbe8a009383b57880e56729e7c6e3f8459cc19dec08f29c"
+  },
+  "id": "6WwTvkbLpan1OBKv",
+  "tags": []
+}
